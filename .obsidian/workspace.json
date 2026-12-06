@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "9d82dba4fb7e8617",
+    "type": "split",
+    "children": [
+      {
+        "id": "5bbbd1cecc8bf93a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b3b676bbe7dd961",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "40 Concepts/Architecture de Kubernetes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Architecture de Kubernetes"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "17e176791f31e15f",
+    "type": "split",
+    "children": [
+      {
+        "id": "02c0c6b9d8b0e51a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "aeb4dad7e65ed42a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "f76052ad3766c2f9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "1f5d5f784c1b377c",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 335.8999938964844
+  },
+  "right": {
+    "id": "9c0e0bcec6610760",
+    "type": "split",
+    "children": [
+      {
+        "id": "295c192b3ef04276",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "dd943befde2be0b6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétroliens"
+            }
+          },
+          {
+            "id": "27047ba873d81b57",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants"
+            }
+          },
+          {
+            "id": "5a9a25e61e40d9d1",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "44be4f9ece6b4e75",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "027c3c31accf743b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer un nouveau canvas": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false
+    }
+  },
+  "active": "7b3b676bbe7dd961",
+  "lastOpenFiles": [
+    "30 Services/GCP Google Kubernetes Engine.md",
+    "40 Concepts/Architecture de Kubernetes.md",
+    "30 Services/GCP Spanner.md",
+    "20 Catégories/Bases de données.md",
+    "40 Concepts/Connecter des réseaux à un VPC Google.md",
+    "40 Concepts/Choisir un équilibreur de charge.md",
+    "40 Concepts/Choisir un load balancer.md",
+    "60 Ressources/Cloud Load Balancing - modes de déploiement.png",
+    "60 Ressources/Arbre de décision - connecter des serveurs sur site à Google Cloud.png",
+    "40 Concepts/sed3aIxMx",
+    "40 Concepts/Adresses IP et réseaux VPC.md",
+    "30 Services/GCP Cloud Observability.md",
+    "40 Concepts/Choisir un service de stockage de données.md",
+    "30 Services/GCP Cloud Storage.md",
+    "60 Ressources/Arbre de décision - choisir un service de stockage de données.png",
+    "60 Ressources/Services de stockage et bases de données GCP.png",
+    "40 Concepts/Organisation des ressources.md",
+    "60 Ressources/Réseaux VPC - VPC global.png",
+    "60 Ressources/Réseaux VPC - sous-réseaux multi-zones.png",
+    "60 Ressources/Réseaux VPC - isolation des systèmes.png",
+    "60 Ressources/Mapping GCP.png",
+    "60 Ressources/Comparatif des options de stockage GCP.png",
+    "60 Ressources/Cloud Storage - classes de stockage.png",
+    "30 Services/GCP VPC.md",
+    "20 Catégories/Conteneurs et Kubernetes.md",
+    "20 Catégories/Calcul.md",
+    "30 Services/GCP Cloud Run Functions.md",
+    "30 Services/GCP Cloud Run.md",
+    "30 Services/GCP Artifact Registry.md",
+    "30 Services/GCP Cloud Workstations.md",
+    "30 Services/GCP Bigtable.md",
+    "30 Services/GCP Firestore.md",
+    "30 Services/GCP Pub-Sub.md",
+    "00 Inbox/Sans titre.base",
+    "Sans titre 1.canvas",
+    "Sans titre.canvas",
+    "30 Services/GCP Compute Engine.md",
+    "40 Concepts/IaaS, PaaS, SaaS et serverless.md",
+    "40 Concepts/Émulateurs locaux de services cloud.md",
+    "40 Concepts/Modèle de responsabilité partagée.md",
+    "30 Services/GCP IAM et comptes de service.md.tmp.6436.903fa611e52e",
+    "30 Services/GCP 1",
+    "99 Archives",
+    "90 Templates",
+    "60 Ressources/Scripts",
+    "60 Ressources",
+    "50 Procédures",
+    "40 Concepts"
+  ]
+}

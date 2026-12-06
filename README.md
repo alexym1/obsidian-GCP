@@ -30,7 +30,3 @@ Le point d'entrée est la note `00 Accueil`. Les règles d'écriture sont dans `
 3. Ouvrir la note `00 Accueil`.
 
 Les tableaux de la page d'accueil utilisent le plugin natif **Bases** (Obsidian 1.9 ou plus récent).
-
-## Licence
-
-[MIT](LICENSE)
